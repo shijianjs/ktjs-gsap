@@ -9,6 +9,7 @@ import io.github.shijianjs.ktjs.demo.i18n.texts
 import io.github.shijianjs.ktjs.demo.page.Blocks.codeText
 import io.github.shijianjs.ktjs.demo.page.Blocks.row
 import io.github.shijianjs.ktjs.demo.page.SectionBlock
+import io.github.shijianjs.ktjs.dom.element.inlineStyle
 import io.github.shijianjs.ktjs.dom.element.invoke
 import io.github.shijianjs.ktjs.gsap.core.EaseLike
 import io.github.shijianjs.ktjs.gsap.core.Position
@@ -18,6 +19,7 @@ import io.github.shijianjs.ktjs.gsap.gsap
 import io.github.shijianjs.ktjs.gsap.timelineVars
 import io.github.shijianjs.ktjs.gsap.tweenVars
 import io.github.shijianjs.ktjs.vaadin.button.createButton
+import web.cssom.number
 import web.dom.clickEvent
 import web.events.addHandler
 import web.html.HTMLElement
@@ -123,9 +125,7 @@ internal class AnimationPage : DemoPage() {
     private fun resetBoxes() {
         boxes.forEach { each ->
             each.style.removeProperty("transform")
-            // `opacity` has no numeric type in the CSS vocabulary (`Opacity` is keywords only), so the
-            // reset stays a declaration.
-            each.style.setProperty("opacity", "1")
+            each.inlineStyle.opacity = number(1.0)
         }
     }
 
