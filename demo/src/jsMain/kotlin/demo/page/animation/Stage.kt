@@ -5,13 +5,13 @@ import io.github.shijianjs.ktjs.dom.element.inlineStyle
 import io.github.shijianjs.ktjs.dom.element.invoke
 import io.github.shijianjs.ktjs.dom.webcomponent.CustomElementAdapter
 import io.github.shijianjs.ktjs.gsap.core.TweenTarget
+import io.github.shijianjs.ktjs.vaadin.lumostyles.LumoCustomProperties
 import kotlin.js.JsAny
 import kotlin.js.unsafeCast
 import web.cssom.AlignItems
 import web.cssom.Border
 import web.cssom.ClassName
 import web.cssom.Color
-import web.cssom.CustomPropertyName
 import web.cssom.Display
 import web.cssom.LineStyle
 import web.cssom.Overflow
@@ -28,7 +28,7 @@ internal fun HTMLElement.target(): TweenTarget = TweenTarget(this.unsafeCast<JsA
  * The accent the animated nodes are painted with; Lumo's success colour keeps it on-theme, and the
  * literal is the fallback for the plain-HTML case where the token is not defined.
  */
-internal val ACCENT: Color = `var`(CustomPropertyName<Color>("--lumo-success-color"), Color("rgb(47, 158, 68)"))
+internal val ACCENT: Color = `var`(LumoCustomProperties.SUCCESS_COLOR, Color("rgb(47, 158, 68)"))
 
 /**
  * `<gsap-stage>`: the dashed board the animated nodes move inside. It clips them at its edges.
