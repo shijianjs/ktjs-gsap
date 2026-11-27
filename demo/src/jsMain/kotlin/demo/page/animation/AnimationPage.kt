@@ -16,12 +16,12 @@ import io.github.shijianjs.ktjs.gsap.core.TweenValue
 import io.github.shijianjs.ktjs.gsap.gsap
 import io.github.shijianjs.ktjs.gsap.timelineVars
 import io.github.shijianjs.ktjs.gsap.tweenVars
-import io.github.shijianjs.ktjs.vaadin.button.createButton
 import web.cssom.number
 import web.dom.clickEvent
 import web.events.addHandler
 import web.html.HTMLElement
 import web.html.HtmlTagName
+import io.github.shijianjs.ktjs.vaadin.VaadinTagName
 
 /**
  * The animation page: both examples on one page, because they are one story — the timeline builds
@@ -40,11 +40,11 @@ internal class AnimationPage : DemoPage() {
 
     private val dotElement: Dot = Dot.NAME()
 
-    private val timelinePlay = createButton()
+    private val timelinePlay = VaadinTagName.button()
 
-    private val timelineReset = createButton()
+    private val timelineReset = VaadinTagName.button()
 
-    private val easingPlay = createButton()
+    private val easingPlay = VaadinTagName.button()
 
     private val easingLabel: HTMLElement = HtmlTagName.label {}
 
