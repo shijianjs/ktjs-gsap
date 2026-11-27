@@ -34,7 +34,7 @@ internal class OverviewPage : DemoPage() {
         // One `li` per bullet, each bound to its own string: a language switch rewrites the text and
         // leaves the list itself alone.
         val bullets = HtmlTagName.ul {
-            List(4) { index -> overviewTexts.bind(+HtmlTagName.li()) { it.bullets.getOrNull(index).orEmpty() } }
+            List(4) { index -> overviewTexts.bind(+HtmlTagName.li()) { textContent = it.bullets.getOrNull(index).orEmpty() } }
         }
         purpose.body.append(overviewTexts.bind(HtmlTagName.p()) { textContent = it.body }, bullets)
 

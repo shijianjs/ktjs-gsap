@@ -77,7 +77,7 @@ internal class AnimationPage : DemoPage() {
         animationTexts.bind(timelinePlay) { textContent = it.play }
         animationTexts.bind(timelineReset) { textContent = it.reset }
         animationTexts.bind(easingPlay) { textContent = it.play }
-        animationTexts.bind(easingLabel) { it.easingLabel + ": " }
+        animationTexts.bind(easingLabel) { textContent = it.easingLabel + ": " }
 
         // The snippet next to the timeline: the same call the page makes, so the page shows both the
         // result and the API that produced it.
