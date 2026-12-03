@@ -22,10 +22,9 @@ kotlin {
         useEsModules()
 
         compilerOptions {
-            // ES2015 is the first target whose output can express a real class, which the
-            // `Animation` hierarchy GSAP exposes needs. Kotlin/JS accepts es5/es2015 only
-            // (es2020 fails).
-            target = "es2015"
+            // ES2020 is the first target whose output can express a real class, which the
+            // `Animation` hierarchy GSAP exposes needs. Kotlin 2.5 accepts es5/ES2020/es2020; es2020 is the newest.
+            target = "es2020"
 
             // `JsAny` and the `unsafeJso`-style interop used by the vars builders are marked
             // experimental for the wasm interop, and this module is JS-only.
@@ -54,7 +53,7 @@ kotlin {
 
     sourceSets {
         jsMain.dependencies {
-            implementation(npm("gsap", upstreamVersion))
+            npm("gsap", upstreamVersion)
 
             // The public surface exposes kotlin-browser types (`HTMLElement`, `Element`), so this is
             // `api`: a consumer compiles against them through this module.
