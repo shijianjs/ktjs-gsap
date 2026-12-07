@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024" role="img" aria-label="ktjs-gsap logo">
+  <title>ktjs-gsap logo</title>
+  <defs>
+    <linearGradient id="rear-fill" x1="92" y1="184" x2="324" y2="484" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00e8f7"/>
+      <stop offset=".48" stop-color="#009dfc"/>
+      <stop offset="1" stop-color="#003dff"/>
+    </linearGradient>
+    <linearGradient id="body-fill" x1="700" y1="192" x2="700" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#008cff"/>
+      <stop offset=".24" stop-color="#0055fa"/>
+      <stop offset=".5" stop-color="#8ac8ff"/>
+      <stop offset=".76" stop-color="#dceeff"/>
+      <stop offset="1" stop-color="#086aff"/>
+    </linearGradient>
+    <linearGradient id="panel-fill" x1="684" y1="284" x2="684" y2="784" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f1f8ff"/>
+      <stop offset=".5" stop-color="#d5e8ff"/>
+      <stop offset="1" stop-color="#a5d4ff"/>
+    </linearGradient>
+    <linearGradient id="ribbon-fill" x1="180" y1="440" x2="440" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d22aff"/>
+      <stop offset=".35" stop-color="#f34ee8"/>
+      <stop offset=".7" stop-color="#ff7c92"/>
+      <stop offset="1" stop-color="#ffce00"/>
+    </linearGradient>
+    <linearGradient id="ribbon-edge" x1="100" y1="520" x2="676" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff00df"/>
+      <stop offset=".5" stop-color="#ff4c8c"/>
+      <stop offset="1" stop-color="#ffa000"/>
+    </linearGradient>
+    <linearGradient id="lower-fill" x1="272" y1="536" x2="516" y2="848" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0046f5"/>
+      <stop offset=".45" stop-color="#009eff"/>
+      <stop offset="1" stop-color="#00e7f3"/>
+    </linearGradient>
+    <linearGradient id="lower-edge" x1="140" y1="660" x2="340" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0638f1"/>
+      <stop offset="1" stop-color="#00d9ff"/>
+    </linearGradient>
+    <linearGradient id="orange-button" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff75a"/>
+      <stop offset="1" stop-color="#ffaf00"/>
+    </linearGradient>
+    <linearGradient id="blue-button" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#00e9ff"/>
+      <stop offset="1" stop-color="#0088ff"/>
+    </linearGradient>
+    <linearGradient id="purple-button" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d8aaff"/>
+      <stop offset="1" stop-color="#8b3cff"/>
+    </linearGradient>
+    <linearGradient id="yellow-button" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffd900"/>
+      <stop offset="1" stop-color="#ff9700"/>
+    </linearGradient>
+    <linearGradient id="button-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="play-fill" x1="800" y1="604" x2="940" y2="772" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00eaff"/>
+      <stop offset=".48" stop-color="#00aaff"/>
+      <stop offset="1" stop-color="#0059f5"/>
+    </linearGradient>
+    <linearGradient id="play-gloss" x1="852" y1="620" x2="848" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d7f7ff"/>
+    </linearGradient>
+    <linearGradient id="trailing-line" x1="512" y1="792" x2="944" y2="804" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9ffff"/>
+      <stop offset=".5" stop-color="#b8eaff"/>
+      <stop offset="1" stop-color="#f5ffff"/>
+    </linearGradient>
+    <linearGradient id="pencil-fill" x1="740" y1="400" x2="768" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00cfff"/>
+      <stop offset=".5" stop-color="#0099ff"/>
+      <stop offset="1" stop-color="#0052e9"/>
+    </linearGradient>
+    <path id="panel-mark" d="M0 0H4V24H0Z"/>
+  </defs>
+
+
+
+  <g id="calendar-body">
+    <path d="M160 188H892C936 188 964 216 964 260V772C964 788 956 796 940 796H160C104 796 64 756 64 700V272C64 220 104 188 160 188Z" fill="url(#rear-fill)" stroke="#0067ff" stroke-width="8"/>
+    <path d="M160 196H892C928 196 952 220 956 256" fill="none" stroke="#8bfaff" stroke-width="5"/>
+    <path d="M160 276H888C924 276 948 300 948 336V764C948 780 940 788 920 788H160C116 788 80 752 80 708V276Z" fill="url(#body-fill)" stroke="#0045e9" stroke-width="5"/>
+    <path d="M88 276C88 228 116 204 164 200" fill="none" stroke="#b8ffff" stroke-width="5"/>
+  </g>
+
+  <g id="calendar-panel">
+    <path d="M448 288H892C920 288 936 308 936 336V768C936 780 928 784 912 784H440C412 784 400 768 400 740V336C400 308 416 288 448 288Z" fill="url(#panel-fill)"/>
+    <path d="M444 292H888C916 292 932 308 932 336" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="5"/>
+    <path d="M404 452H932M404 576H932M404 700H932" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="4"/>
+  </g>
+
+  <g id="calendar-header-markings" fill="#0076ff">
+    <use href="#panel-mark" x="516" y="332"/>
+    <use href="#panel-mark" x="560" y="332"/>
+    <use href="#panel-mark" x="604" y="332"/>
+    <use href="#panel-mark" x="648" y="332"/>
+    <use href="#panel-mark" x="692" y="332"/>
+    <use href="#panel-mark" x="736" y="332"/>
+    <use href="#panel-mark" x="780" y="332"/>
+    <use href="#panel-mark" x="824" y="332"/>
+    <use href="#panel-mark" x="868" y="332"/>
+    <use href="#panel-mark" x="912" y="332"/>
+    <path d="M520 340H720V344H520Z" fill="#fff" opacity=".3"/>
+  </g>
+
+  <g id="calendar-mark-shadows" fill="#6475ed" opacity=".24">
+    <path d="M480 400H716C732 400 744 412 744 428 744 444 732 456 716 456H480C464 456 452 444 452 428 452 412 464 400 480 400Z"/>
+    <path d="M572 460H828C844 460 856 472 856 488 856 504 844 516 828 516H572C556 516 544 504 544 488 544 472 556 460 572 460Z"/>
+    <path d="M668 524H900C916 524 928 536 928 552 928 568 916 580 900 580H668C652 580 640 568 640 552 640 536 652 524 668 524Z"/>
+  </g>
+
+  <g id="calendar-markings" stroke-width="3">
+    <path d="M480 396H716C732 396 740 408 740 424 740 440 728 448 716 448H480C464 448 456 440 456 424 456 408 464 396 480 396Z" fill="url(#blue-button)" stroke="#008aff"/>
+    <path d="M576 456H824C840 456 852 468 852 484 852 500 840 508 824 508H576C560 508 548 500 548 484 548 468 560 456 576 456Z" fill="url(#purple-button)" stroke="#9142ff"/>
+    <path d="M668 516H900C916 516 924 528 924 544 924 560 912 568 900 568H668C652 568 644 560 644 544 644 528 652 516 668 516Z" fill="url(#yellow-button)" stroke="#ff8c00"/>
+    <path d="M480 400H712C724 400 732 404 736 412H464C468 404 472 400 480 400Z" fill="#fff" opacity=".35"/>
+    <path d="M576 460H820C832 460 840 464 844 472H556C560 464 568 460 576 460Z" fill="#fff" opacity=".3"/>
+    <path d="M668 520H896C908 520 916 524 920 532H652C656 524 660 520 668 520Z" fill="#fff" opacity=".4"/>
+  </g>
+
+  <g id="calendar-mark-highlights" fill="#e8ffff">
+    <path d="M564 400 580 420 564 440 544 420Z"/>
+    <path d="M656 460 676 480 656 500 636 480Z"/>
+    <path d="M696 520 716 540 696 560 676 540Z"/>
+  </g>
+
+  <g id="calendar-header-buttons" stroke-width="4">
+    <circle cx="790" cy="234" r="23" fill="url(#orange-button)" stroke="#ff5b00"/>
+    <circle cx="850" cy="234" r="22" fill="url(#orange-button)" stroke="#ff8d00"/>
+    <circle cx="908" cy="234" r="22" fill="url(#blue-button)" stroke="#00b72b"/>
+    <path d="M772 228C776 216 788 212 796 220 784 216 780 220 772 228ZM832 228C836 216 848 212 856 220 844 216 840 220 832 228ZM892 228C896 216 908 212 916 220 904 216 900 220 892 228Z" fill="#fff" opacity=".8"/>
+  </g>
+
+  <g id="pencil-shadow">
+    <path d="M760 352H772V784H760Z" fill="#5e7ee6" opacity=".24"/>
+  </g>
+
+  <g id="diagonal-pencil">
+    <path d="M124 676 348 452 676 780C704 808 708 836 680 860 668 872 648 876 624 876H456C416 876 384 864 356 836Z" fill="#0048ed" stroke="#0050ff" stroke-width="8"/>
+    <path d="M128 672 348 456 672 780C692 800 700 824 684 844 672 864 648 868 620 868H460C420 868 392 856 364 828Z" fill="url(#lower-fill)"/>
+    <path d="M128 672 164 636 436 836C456 852 472 860 496 868H460C420 868 392 856 364 828Z" fill="url(#lower-edge)" opacity=".8"/>
+    <path d="M352 464 664 780C676 792 684 804 688 816" fill="none" stroke="#9effff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M140 668 356 828C384 852 412 860 448 864" fill="none" stroke="#00eaff" stroke-width="4"/>
+    <path d="M472 796H508V840H472Z" fill="#b8ffff" stroke="#008cff" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M476 800H504V808H476Z" fill="#fff"/>
+  </g>
+
+  <g id="ribbon-shadow">
+    <path d="M68 540 476 136C496 116 516 108 552 108H656C696 108 716 144 696 176 688 188 676 200 660 212L128 696C100 720 100 748 124 784 80 776 44 740 40 692V600C40 576 48 556 68 540Z" fill="#002bbf" opacity=".38"/>
+  </g>
+
+  <g id="diagonal-ribbon">
+    <path d="M72 512 472 128C492 108 512 100 548 100H652C684 100 704 124 700 148 696 168 676 188 656 204L124 684C96 708 92 740 112 772 68 760 36 724 32 676V592C32 556 44 532 72 512Z" fill="url(#ribbon-fill)" stroke="#ff4b00" stroke-width="5"/>
+    <path d="M40 668V592C40 560 48 536 76 512L480 128C500 108 520 104 552 104H652C672 104 684 112 692 124" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M116 680C92 704 88 736 104 764" fill="none" stroke="#8e00d9" stroke-width="6" stroke-linecap="round"/>
+    <path d="M48 656V592C48 564 56 544 80 520" fill="none" stroke="#ffc1ff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <g id="play-button-shadow">
+    <path d="M872 584C936 584 988 632 988 696 988 760 936 812 872 812 808 812 756 760 756 696 756 632 808 584 872 584Z" fill="#0065e8" opacity=".35"/>
+  </g>
+
+  <g id="play-button">
+    <circle cx="872" cy="684" r="116" fill="url(#play-fill)" stroke="#006aff" stroke-width="8"/>
+    <path d="M772 672C776 620 816 584 868 584 916 584 956 616 968 660" fill="none" stroke="#8cffff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M844 628C852 624 856 628 864 632L924 668C932 672 932 680 924 688L864 732C852 740 844 736 844 724V640C844 636 844 632 844 628Z" fill="#0066e9" opacity=".35" transform="translate(0 4)"/>
+    <path d="M844 628C852 624 856 628 864 632L924 668C932 672 932 680 924 688L864 732C852 740 844 736 844 724V636C844 632 844 628 844 628Z" fill="url(#play-gloss)" stroke="#0078ff" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <g id="trailing-connection-shadow">
+    <path d="M512 808C560 760 620 720 668 716 728 704 772 752 820 792 844 812 868 820 912 804L944 792V820C900 840 868 844 832 828 780 804 752 756 708 744 644 720 584 768 528 828Z" fill="#0064ed" opacity=".3"/>
+  </g>
+
+  <g id="trailing-connection">
+    <path d="M512 804C560 756 620 716 668 712 728 700 772 748 820 788 844 808 868 816 908 800L940 788V812C900 832 868 836 832 820 780 796 752 748 708 736 644 716 584 764 528 820Z" fill="url(#trailing-line)" stroke="#0087ff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M524 804C572 756 628 720 672 720 728 708 768 756 816 792 844 816 876 824 924 800" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g id="connection-nodes">
+    <path d="M676 712H708V732H676Z" fill="#b5faff" stroke="#008bff" stroke-width="4"/>
+    <circle cx="692" cy="716" r="20" fill="#e1ffff" stroke="#008dff" stroke-width="5"/>
+    <path d="M680 712C680 704 688 700 696 704" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="892" cy="832" r="23" fill="#d8ffff" stroke="#0084ff" stroke-width="5"/>
+    <path d="M876 828C880 816 892 812 900 820" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M936 784H960C964 784 968 788 968 792V812C968 820 964 824 956 824H936C932 824 928 820 928 816V796C928 788 932 784 936 784Z" fill="#c9faff" stroke="#0080ff" stroke-width="5"/>
+    <path d="M936 788H960V796H936Z" fill="#fff"/>
+  </g>
+</svg>

@@ -4,14 +4,14 @@ description: Kotlin/JS bindings for GSAP — the core engine and every plugin th
 hide_table_of_contents: true
 ---
 
-import logo from '@site/static/img/ktjs-gsap-logo.png';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 {/* The `<ktjs-…>` sections come from the ktjs-docusaurus kit: the Gradle plugin publishes its bundle
     under `static/ktjs-client/`, and `ClientModule.kt` loads it once the page is hydrated. `href`s stay
     relative so the same page works under both locale prefixes; `logo` is imported so the URL carries
     whatever `baseUrl` this site is deployed under. */}
 
-<ktjs-hero logo-src={logo} title="ktjs-gsap" tagline="Kotlin/JS bindings for GSAP — the core engine and every plugin that ships free">
+<ktjs-hero logo-src={useBaseUrl('/img/ktjs-gsap-logo.svg')} title="ktjs-gsap" tagline="Kotlin/JS bindings for GSAP — the core engine and every plugin that ships free">
 
 <ktjs-action kind="primary" href="intro">Get started</ktjs-action>
 
