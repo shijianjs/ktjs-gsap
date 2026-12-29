@@ -8,6 +8,7 @@ import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
 import kotlin.js.unsafeCast
 import web.cssom.ClassName
+import web.cssom.px
 import web.dom.document
 import web.html.HTMLElement
 import web.html.HtmlTagName
@@ -23,8 +24,8 @@ class GsapTest {
     private fun box(className: String): HTMLElement {
         val host = document.createElement(HtmlTagName.div)
         host.className = ClassName(className)
-        host.style.width = "100px"
-        host.style.height = "100px"
+        host.style.width = 100.px
+        host.style.height = 100.px
         document.body.appendChild(host)
         return host
     }
@@ -49,9 +50,9 @@ class GsapTest {
         assertTrue(tween.targets<HTMLElement>().isNotEmpty())
         assertEquals(target, tween.targets<HTMLElement>().first())
         // The tween is paused, so nothing was written to the element yet.
-        assertEquals("", target.style.transform)
+        assertEquals("", target.style.getPropertyValue("transform"))
         tween.progress(1.0, null)
-        assertTrue(target.style.transform.contains("100"), target.style.transform)
+        assertTrue(target.style.getPropertyValue("transform").contains("100"), target.style.getPropertyValue("transform"))
     }
 
     @Test
@@ -78,7 +79,7 @@ class GsapTest {
     fun setWritesTheValueImmediately() {
         val target = box("set-target")
         gsap.set(TweenTarget(".set-target"), tweenVars { opacity = TweenValue(0.5) })
-        assertEquals("0.5", target.style.opacity)
+        assertEquals("0.5", target.style.getPropertyValue("opacity"))
     }
 
     @Test
