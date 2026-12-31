@@ -1,4 +1,5 @@
 ---
+slug: /intro
 sidebar_position: 1
 title: Introduction
 ---
@@ -39,10 +40,10 @@ not compile, and a plugin cannot be used before its package is imported.
 ## License
 
 The wrapper itself is MIT. The upstream `gsap` license differs from it — read the
-[license notes](guide/license.md) before shipping it commercially.
+[license notes](license.md) before shipping it commercially.
 
 ## Where to go next
 
-- [Getting started](guide/getting-started.md) — add the dependency, make the first call, run the build.
-- [API overview](guide/api-overview.md) — package layout, type mapping conventions, common patterns.
-- [Demo](guide/demo.md) — see it running in the browser.
+- [Getting started](getting-started.md) — add the dependency, make the first call.
+- [API overview](api-overview.md) — package layout, type mapping conventions, common patterns.
+- [Demo](demo.md) — see it running in the browser.

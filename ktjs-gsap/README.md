@@ -55,4 +55,4 @@ registry**, so the `resolved` URLs CI uses are not mirror URLs:
 ## License
 
 The wrapper is MIT. The upstream GSAP license is the Standard "no charge" license, not MIT —
-read the [license page](../docs/src/jsMain/resources/docs/guide/license.md) before shipping.
+read the [license page](../docs/src/jsMain/resources/docs/user-guide/license.md) before shipping.

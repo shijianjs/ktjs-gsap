@@ -53,4 +53,4 @@ gsap.to(
 ## 许可证
 
 wrapper 是 MIT。上游 GSAP 使用 Standard "no charge" license，不是 MIT —— 上线前请看
-[许可证页](../docs/src/jsMain/resources/docs/guide/license.md)。
+[许可证页](../docs/src/jsMain/resources/docs/user-guide/license.md)。

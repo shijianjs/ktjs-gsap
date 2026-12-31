@@ -18,7 +18,7 @@ kotlin {
             implementation("io.github.shijianjs:ktjs-gsap:3.15.1-kt.1")
             // The public API exposes `kotlin-browser`'s `web.*` types, so a consumer must be able to
             // compile against them.
-            implementation("org.jetbrains.kotlin-wrappers:kotlin-browser:2026.11.2")
+            implementation("org.jetbrains.kotlin-wrappers:kotlin-browser:2026.12.5")
         }
     }
 }
@@ -73,11 +73,5 @@ fun animate() {
 Vars objects are built with `tweenVars { … }` / `timelineVars { … }`; the numeric-and-string
 properties take `TweenValue`, which has one factory per upstream branch of `number | string`.
 
-## Build and test
-
-```bash
-./gradlew build                     # compile, Detekt, browser tests
-./gradlew :ktjs-gsap:jsBrowserTest     # only the wrapper's browser tests
-./gradlew :docs:docusaurusStart     # documentation dev server
-./gradlew pagesSite                 # docs at /, demo at /demo/, Dokka at /api/
-```
+Building this repository, running the tests and refreshing the lock file are covered in
+[Development quick start](../development/quick-start.md).
