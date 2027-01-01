@@ -67,6 +67,18 @@ class DemoPageTest {
             .filter(Locator.FilterOptions().setHasText("bounce.out"))
             .click()
         assertEquals("bounce.out", page.locator("vaadin-select").evaluate("(el) => el.value"))
+
+        // A finished tween replays from its start value instead of sitting at the end position.
+        page.waitForTimeout(1_500.0)
+        page.locator("vaadin-button")
+            .filter(Locator.FilterOptions().setHasText("Play"))
+            .nth(1)
+            .click()
+        page.waitForCondition {
+            val transform = page.locator("gsap-dot").getAttribute("style") ?: ""
+            val match = Regex("translate\\(([0-9.]+)px").find(transform)
+            match == null || match.groupValues[1].toDouble() < 400.0
+        }
     }
 
     @RetryingTest(maxAttempts = 2)

@@ -151,9 +151,13 @@ internal class AnimationPage : DemoPage() {
     }
 
     private fun playDot() {
+        // `fromTo` instead of `to`: after the first run gsap keeps the dot at the end of its travel,
+        // so a second `to` would move from 520 px to 520 px and look dead. Stating the start value
+        // makes every Play (and every easing change) replay the whole travel.
         dotElement.style.removeProperty("transform")
-        gsap.to(
+        gsap.fromTo(
             dotElement.target(),
+            tweenVars { x = TweenValue(0.0) },
             tweenVars {
                 x = TweenValue(DOT_TRAVEL)
                 duration = 1.4
