@@ -46,6 +46,30 @@ class DemoPageTest {
     }
 
     @RetryingTest(maxAttempts = 2)
+    fun `the easing vaadin select drives the tween`(page: Page) {
+        page.navigate("/#/animation", Page.NavigateOptions().setWaitUntil(WaitUntilState.NETWORKIDLE))
+
+        assertEquals(1, page.locator("vaadin-select").count(), "the picker is a Vaadin select")
+        assertEquals(0, page.locator("gsap-easing-picker").count(), "the custom native select is gone")
+
+        // The Play button animates the dot to the right edge of the stage.
+        page.locator("vaadin-button")
+            .filter(Locator.FilterOptions().setHasText("Play"))
+            .nth(1)
+            .click()
+        page.waitForCondition {
+            (page.locator("gsap-dot").getAttribute("style") ?: "").contains("transform")
+        }
+
+        // Choosing another easing plays the tween again with the new curve.
+        page.locator("vaadin-select").click()
+        page.locator("vaadin-select-item")
+            .filter(Locator.FilterOptions().setHasText("bounce.out"))
+            .click()
+        assertEquals("bounce.out", page.locator("vaadin-select").evaluate("(el) => el.value"))
+    }
+
+    @RetryingTest(maxAttempts = 2)
     fun `the language menu swaps the page copy`(page: Page) {
         page.navigate("/#/overview", Page.NavigateOptions().setWaitUntil(WaitUntilState.NETWORKIDLE))
 

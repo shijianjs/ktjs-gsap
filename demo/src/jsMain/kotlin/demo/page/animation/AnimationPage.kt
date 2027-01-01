@@ -16,12 +16,18 @@ import io.github.shijianjs.ktjs.gsap.core.TweenValue
 import io.github.shijianjs.ktjs.gsap.gsap
 import io.github.shijianjs.ktjs.gsap.timelineVars
 import io.github.shijianjs.ktjs.gsap.tweenVars
+import io.github.shijianjs.ktjs.vaadin.VaadinTagName
+import io.github.shijianjs.ktjs.vaadin.select.SelectElement
+import io.github.shijianjs.ktjs.vaadin.select.SelectEvents
+import io.github.shijianjs.ktjs.vaadin.select.SelectItemData
+import io.github.shijianjs.ktjs.vaadin.select.SelectVariants
+import io.github.shijianjs.ktjs.vaadin.themablemixin.addTheme
+import js.objects.unsafeJso
 import web.cssom.number
 import web.dom.clickEvent
+import web.events.addEventHandler
 import web.events.addHandler
-import web.html.HTMLElement
 import web.html.HtmlTagName
-import io.github.shijianjs.ktjs.vaadin.VaadinTagName
 
 /**
  * The animation page: both examples on one page, because they are one story — the timeline builds
@@ -46,9 +52,18 @@ internal class AnimationPage : DemoPage() {
 
     private val easingPlay = VaadinTagName.button()
 
-    private val easingLabel: HTMLElement = HtmlTagName.label {}
+    private val easingSelect: SelectElement = VaadinTagName.select {
+        value = EASINGS.first()
+        items = EASINGS.map { name ->
+            unsafeJso<SelectItemData> {
+                label = name
+                value = name
+            }
+        }.toTypedArray()
+    }.addTheme(SelectVariants.small, SelectVariants.labelAside)
 
-    private val easingSelect: EasingPicker = EasingPicker.NAME { offer(EASINGS) }
+    /** The easing the select last reported, so its initial `value-changed` does not start the tween. */
+    private var seenEasing: String? = EASINGS.first()
 
     /**
      * The staggered timeline; built once, restarted by the Play button.
@@ -77,7 +92,7 @@ internal class AnimationPage : DemoPage() {
         animationTexts.bind(timelinePlay) { textContent = it.play }
         animationTexts.bind(timelineReset) { textContent = it.reset }
         animationTexts.bind(easingPlay) { textContent = it.play }
-        animationTexts.bind(easingLabel) { textContent = it.easingLabel + ": " }
+        animationTexts.bind(easingSelect) { label = it.easingLabel }
 
         // The snippet next to the timeline: the same call the page makes, so the page shows both the
         // result and the API that produced it.
@@ -92,7 +107,7 @@ internal class AnimationPage : DemoPage() {
         val easingSection = SectionBlock.NAME { show() }
         animationTexts.bind(easingSection.heading) { textContent = it.easingHeading }
         animationTexts.bind(easingSection.hint) { textContent = it.easingHint }
-        easingSection.body.append(Row.NAME { add(easingLabel, easingSelect, easingPlay) }, easingStage)
+        easingSection.body.append(Row.NAME { add(easingSelect, easingPlay) }, easingStage)
 
         attachDot()
 
@@ -107,8 +122,15 @@ internal class AnimationPage : DemoPage() {
             resetBoxes()
         }
         easingPlay.clickEvent.addHandler { playDot() }
-        // A native `<select>`: the value it reports is exactly the `ease` name gsap takes.
-        easingSelect.onChange { playDot() }
+        // The Vaadin select's value is exactly the `ease` name gsap takes; its value-changed event also
+        // fires once while the element initialises, so a change from the initial easing is what plays.
+        easingSelect.addEventHandler(SelectEvents.valueChanged) {
+            val chosen = easingSelect.value
+            if (chosen != seenEasing) {
+                seenEasing = chosen
+                playDot()
+            }
+        }
         animationTexts {
             val copy = it
             setTitle(copy.title)
@@ -131,7 +153,7 @@ internal class AnimationPage : DemoPage() {
     private fun playDot() {
         dotElement.style.removeProperty("transform")
         gsap.to(
-            TweenTarget(".dot"),
+            dotElement.target(),
             tweenVars {
                 x = TweenValue(DOT_TRAVEL)
                 duration = 1.4
